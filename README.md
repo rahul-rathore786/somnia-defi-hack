@@ -8,11 +8,11 @@ A decentralized freelancing platform powered by blockchain and AI to ensure secu
 
 ## Submission Information
 
-Submitted to the Arbitrum Open House India: Online Buildathon
+Submitted to the Somnia DeFi Mini Hackathon
 
 <!-- make a biullet list -->
 
-- Live link:https://safe-work-pay-arbitrum.vercel.app/
+- Live link:https://safe-work-pay-Somnia.vercel.app/
 - Presentation video: https://youtu.be/QwiWn4BRBUA
 
 ---
@@ -165,10 +165,10 @@ To run the SafeWorkPay frontend, follow these steps:
    pnpm start
    ```
 
-**Note**: The smart contracts are already deployed on the Arbitrum testnet at the following addresses:
+**Note**: The smart contracts are already deployed on the Somnia testnet at the following addresses:
 
-- Freelance: `0x809942a2E972873791774842334DD9BB2D9d17C5`
-- MOCK-USDT: `0xF2011cFE8E379A4A890A7f1a5CDCC61629A2FA6b`
+- Freelance: `0xF2011cFE8E379A4A890A7f1a5CDCC61629A2FA6b`
+- MOCK-USDT: `0x7BBfC9Ea272595D794990A8C2ea615d95ECe3673`
 
 **Environment Setup**: Make sure to add your MetaMask private key, CometChat credentials, and RPC URL in the `.env` file for the application to function correctly.
 
@@ -223,7 +223,7 @@ change file name .env.example to .env and add the environment variables in the .
 - **Backend (Smart Contracts)**: Solidity, Hardhat, OpenZeppelin Contracts, Node.js, Express.js, @google/generative-ai
 - **Chat Functionality**: CometChat
 - **Package Manager**: pnpm
-- **Blockchain**: Arbitrum (Testnet)
+- **Blockchain**: Somnia (Testnet)
 - **AI**: Custom AI model for code evaluation and dispute resolution (integrated with Gemini API)
 
 ## Additional Notes
