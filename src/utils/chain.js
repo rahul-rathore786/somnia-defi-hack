@@ -85,12 +85,25 @@ export const NETWORKS = {
     rpcUrls: ["https://sepolia-rollup.arbitrum.io/rpc"],
     blockExplorerUrls: ["https://explorer.arbitrum.io/"],
   },
+  // add somnia testnet deatials
+  SOMNIA_TESTNET: {
+    chainId: "0xc488",
+    chainIdDecimal: 50312,
+    chainName: "Somnia Testnet",
+    nativeCurrency: {
+      name: "Somnia",
+      symbol: "STT",
+      decimals: 18,
+    },
+    rpcUrls: ["https://dream-rpc.somnia.network/"],
+    blockExplorerUrls: ["https://shannon-explorer.somnia.network/"],
+  },
 };
 
 /**
  * Switch to a specific network
- * @param {Object} networkConfig - The network configuration object
- * @returns {Promise<boolean>} - True if successful, false otherwise
+ * param {Object} networkConfig - The network configuration object
+ * returns {Promise<boolean>} - True if successful, false otherwise
  */
 export const switchToNetwork = async (networkConfig) => {
   const { ethereum } = window;
@@ -130,7 +143,7 @@ export const addNetwork = async (networkConfig) => {
 
 /**
  * Get the current network ID
- * @returns {Promise<string|null>} - The current network ID or null if not available
+ * returns {Promise<string|null>} - The current network ID or null if not available
  */
 export const getCurrentNetworkId = async () => {
   const { ethereum } = window;
@@ -147,8 +160,8 @@ export const getCurrentNetworkId = async () => {
 
 /**
  * Check if the current network matches the given network
- * @param {string} networkChainId - The chain ID to check against
- * @returns {Promise<boolean>} - True if current network matches, false otherwise
+ * param {string} networkChainId - The chain ID to check against
+ * returns {Promise<boolean>} - True if current network matches, false otherwise
  */
 export const isCorrectNetwork = async (networkChainId) => {
   const currentChainId = await getCurrentNetworkId();
@@ -157,8 +170,8 @@ export const isCorrectNetwork = async (networkChainId) => {
 
 /**
  * Get network name from chain ID
- * @param {string} chainId - The chain ID in hex format
- * @returns {string} - The network name or "Unknown Network"
+ * param {string} chainId - The chain ID in hex format
+ * returns {string} - The network name or "Unknown Network"
  */
 export const getNetworkName = (chainId) => {
   for (const [key, network] of Object.entries(NETWORKS)) {
